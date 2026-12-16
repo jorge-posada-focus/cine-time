@@ -1,16 +1,16 @@
 {
   "ciudad": "Monteria",
-  "actualizado": "2026-12-15T23:53:39-05:00",
+  "actualizado": "2026-12-16T15:05:30-05:00",
   "fuentes": {
     "cinemark": {
       "ok": true,
-      "actualizado": "2026-12-15T23:53:39-05:00",
-      "funciones": 80
+      "actualizado": "2026-12-16T15:05:30-05:00",
+      "funciones": 75
     },
     "royal": {
       "ok": true,
-      "actualizado": "2026-12-15T23:53:39-05:00",
-      "funciones": 134
+      "actualizado": "2026-12-16T15:05:30-05:00",
+      "funciones": 147
     },
     "cine_colombia": {
       "ok": false,
@@ -81,152 +81,16 @@
       "duracion_min": 109,
       "clasificacion": "Para todo público",
       "imagen": null
+    },
+    {
+      "id": "rf-4130",
+      "titulo": "JUMANJI: EN EL MUNDO REAL",
+      "duracion_min": 126,
+      "clasificacion": "Para mayores de 7 años",
+      "imagen": null
     }
   ],
   "funciones": [
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-16",
-      "hora": "00:01",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 5 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-16",
-      "hora": "00:01",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 4 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00029627",
-      "fecha": "2026-12-16",
-      "hora": "10:15",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 5",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00026751",
-      "fecha": "2026-12-16",
-      "hora": "10:35",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 4",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-16",
-      "hora": "11:30",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 2 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00028515",
-      "fecha": "2026-12-16",
-      "hora": "11:45",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 3",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4197",
-      "fecha": "2026-12-16",
-      "hora": "12:00",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 3 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00028515",
-      "fecha": "2026-12-16",
-      "hora": "13:00",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 5",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-16",
-      "hora": "14:00",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 1 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00026751",
-      "fecha": "2026-12-16",
-      "hora": "14:10",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 4",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-3965",
-      "fecha": "2026-12-16",
-      "hora": "14:10",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 4 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-16",
-      "hora": "14:30",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 3 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-16",
-      "hora": "15:00",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 2 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
     {
       "cine": "cm-buenavista",
       "pelicula": "cm-HO00028515",
@@ -2428,6 +2292,171 @@
       "precio_origen": "calculado"
     },
     {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-25",
+      "hora": "13:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-25",
+      "hora": "16:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-25",
+      "hora": "18:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-25",
+      "hora": "21:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-26",
+      "hora": "13:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-26",
+      "hora": "16:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-26",
+      "hora": "18:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-26",
+      "hora": "21:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-27",
+      "hora": "13:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-27",
+      "hora": "16:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-27",
+      "hora": "18:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-27",
+      "hora": "21:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-28",
+      "hora": "18:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-28",
+      "hora": "21:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
       "cine": "cm-buenavista",
       "pelicula": "cm-HO00029605",
       "fecha": "2026-12-29",
@@ -2436,6 +2465,72 @@
       "idioma": "original",
       "sala": "Sala 5",
       "precio": 8500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-29",
+      "hora": "16:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-29",
+      "hora": "18:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-29",
+      "hora": "21:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-30",
+      "hora": "16:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-30",
+      "hora": "18:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-30",
+      "hora": "21:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 6500,
       "precio_origen": "calculado"
     }
   ],
