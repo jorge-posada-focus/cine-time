@@ -1,16 +1,16 @@
 {
   "ciudad": "Monteria",
-  "actualizado": "2026-12-22T12:46:10-05:00",
+  "actualizado": "2026-12-23T12:39:59-05:00",
   "fuentes": {
     "cinemark": {
       "ok": true,
-      "actualizado": "2026-12-22T12:46:10-05:00",
-      "funciones": 19
+      "actualizado": "2026-12-23T12:39:59-05:00",
+      "funciones": 10
     },
     "royal": {
       "ok": true,
-      "actualizado": "2026-12-22T12:46:10-05:00",
-      "funciones": 53
+      "actualizado": "2026-12-23T12:39:59-05:00",
+      "funciones": 134
     },
     "cine_colombia": {
       "ok": false,
@@ -48,13 +48,6 @@
       "imagen": null
     },
     {
-      "id": "cm-HO00029627",
-      "titulo": "Bienvenidos a Hexe",
-      "duracion_min": 105,
-      "clasificacion": "Todos",
-      "imagen": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6ae0efff996559e1daf795ec/common/bienvenidos-a-hexe-109346-1793131813091"
-    },
-    {
       "id": "cm-HO00029605",
       "titulo": "BTS ARIRANG YAKARTA",
       "duracion_min": 195,
@@ -88,273 +81,16 @@
       "duracion_min": 126,
       "clasificacion": "Para mayores de 7 años",
       "imagen": null
+    },
+    {
+      "id": "rf-4181",
+      "titulo": "SUBMARINITOS: VIAJE AL FIN DEL MUNDO",
+      "duracion_min": 86,
+      "clasificacion": "Para todo público",
+      "imagen": null
     }
   ],
   "funciones": [
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00028515",
-      "fecha": "2026-12-22",
-      "hora": "11:45",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 3",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00028515",
-      "fecha": "2026-12-22",
-      "hora": "13:05",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 5",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-22",
-      "hora": "13:30",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 5 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-22",
-      "hora": "14:00",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 1 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00026751",
-      "fecha": "2026-12-22",
-      "hora": "14:05",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 4",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-3965",
-      "fecha": "2026-12-22",
-      "hora": "14:10",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 4 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-22",
-      "hora": "14:30",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 3 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-22",
-      "hora": "15:00",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 2 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00028515",
-      "fecha": "2026-12-22",
-      "hora": "16:40",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 5",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-22",
-      "hora": "17:00",
-      "formato": "3D",
-      "idioma": "doblada",
-      "sala": "SALA 5 STD",
-      "precio": null,
-      "precio_origen": "sin_dato"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-22",
-      "hora": "17:30",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 1 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00026751",
-      "fecha": "2026-12-22",
-      "hora": "17:40",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 4",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-3965",
-      "fecha": "2026-12-22",
-      "hora": "17:40",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 4 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-22",
-      "hora": "18:00",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 3 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-22",
-      "hora": "18:30",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 2 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00028515",
-      "fecha": "2026-12-22",
-      "hora": "18:55",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 3",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00028515",
-      "fecha": "2026-12-22",
-      "hora": "20:15",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 5",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-22",
-      "hora": "20:30",
-      "formato": "3D",
-      "idioma": "doblada",
-      "sala": "SALA 5 STD",
-      "precio": null,
-      "precio_origen": "sin_dato"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-22",
-      "hora": "21:00",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 1 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-3965",
-      "fecha": "2026-12-22",
-      "hora": "21:10",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 4 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00026751",
-      "fecha": "2026-12-22",
-      "hora": "21:15",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 4",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-22",
-      "hora": "21:30",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 3 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-22",
-      "hora": "22:00",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 2 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "cm-buenavista",
-      "pelicula": "cm-HO00029627",
-      "fecha": "2026-12-23",
-      "hora": "10:15",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "Sala 5",
-      "precio": 8500,
-      "precio_origen": "calculado"
-    },
     {
       "cine": "cm-buenavista",
       "pelicula": "cm-HO00026751",
@@ -367,17 +103,6 @@
       "precio_origen": "calculado"
     },
     {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4097",
-      "fecha": "2026-12-23",
-      "hora": "11:30",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 2 STD",
-      "precio": 6500,
-      "precio_origen": "calculado"
-    },
-    {
       "cine": "cm-buenavista",
       "pelicula": "cm-HO00028515",
       "fecha": "2026-12-23",
@@ -386,17 +111,6 @@
       "idioma": "doblada",
       "sala": "Sala 3",
       "precio": 8500,
-      "precio_origen": "calculado"
-    },
-    {
-      "cine": "rf-nuestro-monteria",
-      "pelicula": "rf-4197",
-      "fecha": "2026-12-23",
-      "hora": "12:00",
-      "formato": "2D",
-      "idioma": "doblada",
-      "sala": "SALA 3 STD",
-      "precio": 6500,
       "precio_origen": "calculado"
     },
     {
@@ -643,6 +357,50 @@
     },
     {
       "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-25",
+      "hora": "11:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4197",
+      "fecha": "2026-12-25",
+      "hora": "12:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4181",
+      "fecha": "2026-12-25",
+      "hora": "12:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-25",
+      "hora": "12:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
       "pelicula": "rf-4130",
       "fecha": "2026-12-25",
       "hora": "13:10",
@@ -651,6 +409,50 @@
       "sala": "SALA 2 STD",
       "precio": 13000,
       "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-25",
+      "hora": "14:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-25",
+      "hora": "14:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-25",
+      "hora": "15:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-25",
+      "hora": "15:50",
+      "formato": "3D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": null,
+      "precio_origen": "sin_dato"
     },
     {
       "cine": "rf-nuestro-monteria",
@@ -667,10 +469,87 @@
       "cine": "rf-nuestro-monteria",
       "pelicula": "rf-4130",
       "fecha": "2026-12-25",
+      "hora": "17:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-25",
+      "hora": "17:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-25",
+      "hora": "18:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-25",
       "hora": "18:50",
       "formato": "2D",
       "idioma": "doblada",
       "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-25",
+      "hora": "19:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-25",
+      "hora": "20:20",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-25",
+      "hora": "20:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-25",
+      "hora": "21:20",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
       "precio": 13000,
       "precio_origen": "calculado"
     },
@@ -687,6 +566,50 @@
     },
     {
       "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-25",
+      "hora": "22:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-26",
+      "hora": "11:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4197",
+      "fecha": "2026-12-26",
+      "hora": "12:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4181",
+      "fecha": "2026-12-26",
+      "hora": "12:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
       "pelicula": "rf-4130",
       "fecha": "2026-12-26",
       "hora": "13:10",
@@ -695,6 +618,50 @@
       "sala": "SALA 2 STD",
       "precio": 13000,
       "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-26",
+      "hora": "14:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-26",
+      "hora": "14:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-26",
+      "hora": "15:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-26",
+      "hora": "15:50",
+      "formato": "3D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": null,
+      "precio_origen": "sin_dato"
     },
     {
       "cine": "rf-nuestro-monteria",
@@ -711,10 +678,87 @@
       "cine": "rf-nuestro-monteria",
       "pelicula": "rf-4130",
       "fecha": "2026-12-26",
+      "hora": "17:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-26",
+      "hora": "17:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-26",
+      "hora": "18:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-26",
       "hora": "18:50",
       "formato": "2D",
       "idioma": "doblada",
       "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-26",
+      "hora": "19:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-26",
+      "hora": "20:20",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-26",
+      "hora": "20:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-26",
+      "hora": "21:20",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
       "precio": 13000,
       "precio_origen": "calculado"
     },
@@ -731,6 +775,61 @@
     },
     {
       "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-26",
+      "hora": "22:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-27",
+      "hora": "11:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4197",
+      "fecha": "2026-12-27",
+      "hora": "12:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4181",
+      "fecha": "2026-12-27",
+      "hora": "12:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-27",
+      "hora": "12:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
       "pelicula": "rf-4130",
       "fecha": "2026-12-27",
       "hora": "13:10",
@@ -739,6 +838,50 @@
       "sala": "SALA 2 STD",
       "precio": 13000,
       "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-27",
+      "hora": "14:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-27",
+      "hora": "14:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-27",
+      "hora": "15:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-27",
+      "hora": "15:50",
+      "formato": "3D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": null,
+      "precio_origen": "sin_dato"
     },
     {
       "cine": "rf-nuestro-monteria",
@@ -755,10 +898,87 @@
       "cine": "rf-nuestro-monteria",
       "pelicula": "rf-4130",
       "fecha": "2026-12-27",
+      "hora": "17:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-27",
+      "hora": "17:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-27",
+      "hora": "18:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-27",
       "hora": "18:50",
       "formato": "2D",
       "idioma": "doblada",
       "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-27",
+      "hora": "19:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-27",
+      "hora": "20:20",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-27",
+      "hora": "20:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-27",
+      "hora": "21:20",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
       "precio": 13000,
       "precio_origen": "calculado"
     },
@@ -772,6 +992,116 @@
       "sala": "SALA 2 STD",
       "precio": 13000,
       "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-27",
+      "hora": "22:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-28",
+      "hora": "11:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4197",
+      "fecha": "2026-12-28",
+      "hora": "12:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4181",
+      "fecha": "2026-12-28",
+      "hora": "12:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-28",
+      "hora": "12:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-28",
+      "hora": "13:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-28",
+      "hora": "14:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-28",
+      "hora": "14:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-28",
+      "hora": "15:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-28",
+      "hora": "15:50",
+      "formato": "3D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": null,
+      "precio_origen": "sin_dato"
     },
     {
       "cine": "rf-nuestro-monteria",
@@ -788,10 +1118,87 @@
       "cine": "rf-nuestro-monteria",
       "pelicula": "rf-4130",
       "fecha": "2026-12-28",
+      "hora": "17:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-28",
+      "hora": "17:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-28",
+      "hora": "18:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-28",
       "hora": "18:50",
       "formato": "2D",
       "idioma": "doblada",
       "sala": "SALA 2 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-28",
+      "hora": "19:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-28",
+      "hora": "20:20",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-28",
+      "hora": "20:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-28",
+      "hora": "21:20",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
       "precio": 13000,
       "precio_origen": "calculado"
     },
@@ -804,6 +1211,28 @@
       "idioma": "doblada",
       "sala": "SALA 2 STD",
       "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-28",
+      "hora": "22:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 13000,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-29",
+      "hora": "11:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 6500,
       "precio_origen": "calculado"
     },
     {
@@ -819,12 +1248,133 @@
     },
     {
       "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4197",
+      "fecha": "2026-12-29",
+      "hora": "12:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4181",
+      "fecha": "2026-12-29",
+      "hora": "12:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-29",
+      "hora": "12:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-29",
+      "hora": "13:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-29",
+      "hora": "14:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-29",
+      "hora": "14:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-29",
+      "hora": "15:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-29",
+      "hora": "15:50",
+      "formato": "3D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": null,
+      "precio_origen": "sin_dato"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
       "pelicula": "rf-4130",
       "fecha": "2026-12-29",
       "hora": "16:00",
       "formato": "2D",
       "idioma": "doblada",
       "sala": "SALA 2 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-29",
+      "hora": "17:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-29",
+      "hora": "17:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-29",
+      "hora": "18:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
       "precio": 6500,
       "precio_origen": "calculado"
     },
@@ -841,6 +1391,50 @@
     },
     {
       "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-29",
+      "hora": "19:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-29",
+      "hora": "20:20",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-29",
+      "hora": "20:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-29",
+      "hora": "21:20",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
       "pelicula": "rf-4130",
       "fecha": "2026-12-29",
       "hora": "21:40",
@@ -849,6 +1443,116 @@
       "sala": "SALA 2 STD",
       "precio": 6500,
       "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-29",
+      "hora": "22:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-30",
+      "hora": "11:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4197",
+      "fecha": "2026-12-30",
+      "hora": "12:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4181",
+      "fecha": "2026-12-30",
+      "hora": "12:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-30",
+      "hora": "12:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-30",
+      "hora": "13:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 2 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-30",
+      "hora": "14:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-30",
+      "hora": "14:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-30",
+      "hora": "15:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-30",
+      "hora": "15:50",
+      "formato": "3D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": null,
+      "precio_origen": "sin_dato"
     },
     {
       "cine": "rf-nuestro-monteria",
@@ -865,10 +1569,87 @@
       "cine": "rf-nuestro-monteria",
       "pelicula": "rf-4130",
       "fecha": "2026-12-30",
+      "hora": "17:30",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-30",
+      "hora": "17:40",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-30",
+      "hora": "18:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-30",
       "hora": "18:50",
       "formato": "2D",
       "idioma": "doblada",
       "sala": "SALA 2 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-30",
+      "hora": "19:00",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4130",
+      "fecha": "2026-12-30",
+      "hora": "20:20",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 1 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-30",
+      "hora": "20:50",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 3 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-30",
+      "hora": "21:20",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 4 STD",
       "precio": 6500,
       "precio_origen": "calculado"
     },
@@ -880,6 +1661,17 @@
       "formato": "2D",
       "idioma": "doblada",
       "sala": "SALA 2 STD",
+      "precio": 6500,
+      "precio_origen": "calculado"
+    },
+    {
+      "cine": "rf-nuestro-monteria",
+      "pelicula": "rf-4097",
+      "fecha": "2026-12-30",
+      "hora": "22:10",
+      "formato": "2D",
+      "idioma": "doblada",
+      "sala": "SALA 5 STD",
       "precio": 6500,
       "precio_origen": "calculado"
     }
